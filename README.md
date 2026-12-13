@@ -1,8 +1,6 @@
-<!DOCTYPE html>
 <html>
     <head>
         <meta charset="UTF-8">
-        <title>nature.ma</title>
     </head>
     <body>
         <table border="1" cellspacing=10 cellpadding=10 >
